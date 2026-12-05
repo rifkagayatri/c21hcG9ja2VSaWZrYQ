@@ -12,49 +12,53 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Rifka =====
-[1]Rifka       |03:52:19 | 04-12-2026| login OK @rifkagayatri | score=4060 rank=1471
-[1]Rifka       |03:52:19 | 04-12-2026| serverTime=2026-12-04T03:52:19.000Z local=2026-12-04T03:52:19.335Z
+[1]Rifka       |11:28:24 | 05-12-2026| login OK @rifkagayatri | score=4140 rank=1412
+[1]Rifka       |11:28:24 | 05-12-2026| serverTime=2026-12-05T11:28:23.000Z local=2026-12-05T11:28:24.041Z
 --> [1]Rifka menjalankan: Claim Daily
-[1]Rifka       |03:52:20 | 04-12-2026| daily: OK +10 poin score=4070
---> [1]Rifka menjalankan: Auto All Tasks (7 pending)
-[1]Rifka       |03:52:21 | 04-12-2026| [1/7] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/rifkagayatri/status/2128698290165439784
-[1]Rifka       |03:52:21 | 04-12-2026| delay 10s...
-[1]Rifka       |03:52:33 | 04-12-2026| [2/7] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/rifkagayatri/status/2128698382880165647
-[1]Rifka       |03:52:33 | 04-12-2026| delay 10s...
-[1]Rifka       |03:52:44 | 04-12-2026| [3/7] 02cbdcdb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/rifkagayatri/status/2128698535179102181
-[1]Rifka       |03:52:44 | 04-12-2026| delay 10s...
-[1]Rifka       |03:52:55 | 04-12-2026| [4/7] ed86e1df (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/rifkagayatri/status/2128698483339682819
-[1]Rifka       |03:52:55 | 04-12-2026| delay 10s...
-[1]Rifka       |03:53:07 | 04-12-2026| [5/7] 8e6c8efc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/rifkagayatri/status/2128698748249396007
-[1]Rifka       |03:53:07 | 04-12-2026| delay 10s...
-[1]Rifka       |03:53:18 | 04-12-2026| [6/7] 07cfe51e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/rifkagayatri/status/2128698841676877152
-[1]Rifka       |03:53:18 | 04-12-2026| delay 10s...
-[1]Rifka       |03:53:29 | 04-12-2026| [7/7] 6b5a5fa1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/rifkagayatri/status/2128698724610160303
-[1]Rifka       |03:53:29 | 04-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Rifka       |03:53:30 | 04-12-2026| [1/1] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128677780233896 | proof=https://x.com/rifkagayatri/status/2128698635142106954
+[1]Rifka       |11:28:25 | 05-12-2026| daily: OK +10 poin score=4150
+--> [1]Rifka menjalankan: Auto All Tasks (10 pending)
+[1]Rifka       |11:28:27 | 05-12-2026| [1/10] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/rifkagayatri/status/2129175498539341380
+[1]Rifka       |11:28:27 | 05-12-2026| delay 10s...
+[1]Rifka       |11:28:38 | 05-12-2026| [2/10] 3f921100 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/rifkagayatri/status/2129175790263444291
+[1]Rifka       |11:28:38 | 05-12-2026| delay 10s...
+[1]Rifka       |11:28:50 | 05-12-2026| [3/10] b806019c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/rifkagayatri/status/2129175775656706254
+[1]Rifka       |11:28:50 | 05-12-2026| delay 10s...
+[1]Rifka       |11:29:01 | 05-12-2026| [4/10] 6336439d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/rifkagayatri/status/2129175719344177833
+[1]Rifka       |11:29:01 | 05-12-2026| delay 10s...
+[1]Rifka       |11:29:13 | 05-12-2026| [5/10] fbed8b9e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/rifkagayatri/status/2129175989921357701
+[1]Rifka       |11:29:13 | 05-12-2026| delay 10s...
+[1]Rifka       |11:29:25 | 05-12-2026| [6/10] bd9297c5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/rifkagayatri/status/2129176013629528414
+[1]Rifka       |11:29:25 | 05-12-2026| delay 10s...
+[1]Rifka       |11:29:36 | 05-12-2026| [7/10] 46c286f4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/rifkagayatri/status/2129175840857710561
+[1]Rifka       |11:29:36 | 05-12-2026| delay 10s...
+[1]Rifka       |11:29:48 | 05-12-2026| [8/10] 6f902677 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/rifkagayatri/status/2129176091022995544
+[1]Rifka       |11:29:48 | 05-12-2026| delay 10s...
+[1]Rifka       |11:30:00 | 05-12-2026| [9/10] 8d90e373 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/rifkagayatri/status/2129176047265737938
+[1]Rifka       |11:30:00 | 05-12-2026| delay 10s...
+[1]Rifka       |11:30:11 | 05-12-2026| [10/10] 70790657 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/rifkagayatri/status/2129175911493946728
+[1]Rifka       |11:30:11 | 05-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Rifka       |11:30:12 | 05-12-2026| [1/1] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129157354012979 | proof=https://x.com/rifkagayatri/status/2129175976282071621
 --> [1]Rifka menjalankan: Watch Anime
-[1]Rifka       |03:53:31 | 04-12-2026| watch: semua video sudah completed
+[1]Rifka       |11:30:13 | 05-12-2026| watch: semua video sudah completed
 --> [1]Rifka menjalankan: Read Article
-[1]Rifka       |03:53:32 | 04-12-2026| news: 35/38 artikel selesai dibaca
-[1]Rifka       |03:53:33 | 04-12-2026| mint eligibility: {"userId":"1876228153850675200","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@grifkaa","status":"submitted","revision":"56889b82-bdbd-4a36-b277-427d83714d5d",
-[1]Rifka       |03:53:39 | 04-12-2026| news [1/3] oshi-claim-how-to-2026-12: OK completed=36
-[1]Rifka       |03:53:46 | 04-12-2026| news [2/3] oshi-cashtag-on-x-2026-12: OK completed=37
-[1]Rifka       |03:53:54 | 04-12-2026| news [3/3] oshi-cashback-swap-2026-12: OK completed=38
+[1]Rifka       |11:30:14 | 05-12-2026| news: 38/38 artikel selesai dibaca
+[1]Rifka       |11:30:15 | 05-12-2026| mint eligibility: {"userId":"1876228153850675200","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@grifkaa","status":"submitted","revision":"56889b82-bdbd-4a36-b277-427d83714d5d",
+[1]Rifka       |11:30:15 | 05-12-2026| news: semua artikel sudah dibaca
 --> [1]Rifka menjalankan: Quiz Anime
 --> [1]Rifka menjalankan: Music Missions (realtime, bisa lama!)
-[1]Rifka       |03:53:57 | 04-12-2026| music: kedua misi sudah tercapai, stop
-[1]Rifka       |03:53:58 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Rifka       |03:53:58 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Rifka       |03:53:58 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Rifka       |11:30:17 | 05-12-2026| music: kedua misi sudah tercapai, stop
+[1]Rifka       |11:30:17 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Rifka       |11:30:17 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Rifka       |11:30:17 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Rifka menjalankan: Claim Missions
-[1]Rifka       |03:53:58 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Rifka       |03:53:58 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Rifka       |03:53:58 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Rifka       |11:30:17 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Rifka       |11:30:17 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Rifka       |11:30:17 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Rifka menjalankan: Check Eligibility
 
 --- eligibility [1]Rifka ---
-  @rifkagayatri | score=4060 rank=1471
-  tasks    [############--------] 11/18
+  @rifkagayatri | score=4140 rank=1412
+  tasks    [#######-------------] 5/15
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -65,17 +69,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Rifka menjalankan: Read Manga
-[1]Rifka       |03:54:00 | 04-12-2026| manga: 0/13 chapter belum completed
+[1]Rifka       |11:30:20 | 05-12-2026| manga: 0/13 chapter belum completed
 --> [1]Rifka menjalankan: Get Gift
-[1]Rifka       |03:54:01 | 04-12-2026| gift: 3/12 belum diterima
-[1]Rifka       |03:54:02 | 04-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Rifka       |03:54:04 | 04-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Rifka       |03:54:07 | 04-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Rifka       |11:30:22 | 05-12-2026| gift: 3/12 belum diterima
+[1]Rifka       |11:30:23 | 05-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Rifka       |11:30:25 | 05-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Rifka       |11:30:28 | 05-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Rifka menjalankan: Setup Profile
-[1]Rifka       |03:54:09 | 04-12-2026| profile: bio="https://x.com/rifkagayatri" fav=yuki rewardAt=1791709674
-[1]Rifka       |03:54:09 | 04-12-2026| profile: bonus sudah diklaim, skip
+[1]Rifka       |11:30:30 | 05-12-2026| profile: bio="https://x.com/rifkagayatri" fav=yuki rewardAt=1791709674
+[1]Rifka       |11:30:30 | 05-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Rifka menjalankan: Bind Wallet
-[1]Rifka       |03:54:09 | 04-12-2026| wallet: sudah terikat 3TzQktu3NL... (solana)
+[1]Rifka       |11:30:31 | 05-12-2026| wallet: sudah terikat 3TzQktu3NL... (solana)
 
 == RINGKASAN ==
-- Rifka: daily=claimed | tasks OK 8/8 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 3 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Rifka: daily=claimed | tasks OK 11/11 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
